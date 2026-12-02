@@ -623,6 +623,13 @@ html.home { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size
 .home .site-header.is-scrolled { top: 0; height: auto; background: var(--white); -webkit-backdrop-filter: none; backdrop-filter: none; border-radius: 0 0 2px 2px; }
 .home .topbar { display: flex; height: 36px; overflow: hidden; border-radius: 2px 2px 0 0; font-size: 14px; line-height: 18px; transition: height .35s var(--ease); }
 .home .site-header.is-scrolled .topbar { height: 0; visibility: hidden; transition: height .35s var(--ease), visibility 0s .35s; }
+/* Desktop banner hide: the bar's own height/position motion above is unchanged; its content now fades and lifts away with it
+   instead of being clipped at full opacity, and fades back in once the bar has started to reopen. */
+@media (min-width: 992px) {
+  .home .topbar > a { transition: opacity .3s var(--ease) .12s, transform .35s var(--ease) .08s; }
+  .home .site-header.is-scrolled .topbar > a { opacity: 0; transform: translateY(-8px); transition: opacity .2s var(--ease), transform .3s var(--ease); }
+}
+@media (min-width: 992px) and (prefers-reduced-motion: reduce) { .home .topbar > a, .home .site-header.is-scrolled .topbar > a { transition-delay: 0s; } }
 .home .topbar > a { display: grid; place-items: center; }
 .home .topbar .tab { width: 100px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); color: var(--muted); }
 .home .topbar .tab[aria-current] { color: var(--black); border-bottom-color: transparent; }
