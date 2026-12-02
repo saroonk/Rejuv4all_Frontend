@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="ds">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Poppins:wght@400;500;600&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
   <link href="home.css" rel="stylesheet">
@@ -20,66 +20,92 @@
 
 <!-- ============ NAVBAR (same as the other pages) ============ -->
 <header class="site-header" id="site-header">
-  <a class="site-logo" href="index.html" aria-label="Rejuv4All home">
-    <img src="assets/images/web/logo_transparent.png" alt="Rejuv4All" width="700" height="254">
-  </a>
-
-  <nav class="site-nav d-none d-lg-flex" aria-label="Primary">
-    <a href="index.html">Home</a>
-    <a href="about.html">Our Story</a>
-    <a href="index.html#formula">The Formula</a>
-    <a href="index.html#goals">Hair Journey</a>
-    <a href="index.html#ritual">The Ritual</a>
-    <a href="products.html" class="is-current" aria-current="page">Products</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-
-  <div class="site-tools">
-    <div class="profile-menu" data-profile-menu>
-      <button class="icon-btn profile-btn" type="button" aria-label="Account menu" aria-haspopup="true" aria-expanded="false" aria-controls="profile-dropdown">
-        <i class="fa-regular fa-user" aria-hidden="true"></i>
-      </button>
-      <div class="profile-dropdown" id="profile-dropdown">
-        <ul>
-          <li><a href="login.html"><i class="fa-regular fa-user" aria-hidden="true"></i>Login</a></li>
-          <li><a class="profile-orders" href="orders.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Orders</a></li>
-        </ul>
+  <div class="topbar">
+    <a class="tab" href="index.html">Home</a>
+    <a class="tab tab-products" href="products.html">Products</a>
+    <a class="promo" href="index.html#shop"><span>Complimentary shipping on <b>every order</b></span></a>
+  </div>
+  <div class="navbar">
+    <button class="icon-btn" type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-controls="mobile-nav" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20M2 12h20M2 19h20"/></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg></button>
+    <nav class="mainnav" aria-label="Primary">
+      <button type="button" data-mega="mega-shop" aria-expanded="false" aria-controls="mega-shop">Shop<i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+      <button type="button" data-mega="mega-ritual" aria-expanded="false" aria-controls="mega-ritual">Ritual<i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="site-logo" href="index.html" aria-label="Rejuv4All home"><img src="assets/images/web/logo_transparent.png" alt="Rejuv4All" width="700" height="254"></a>
+    <div class="site-tools">
+      <a class="btn btn--white nav-cta" href="index.html#shop">Shop Now</a>
+      <a class="icon-btn" href="products.html" aria-label="Search products"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9"/><path d="m17.5 17.5 4.5 4.5"/></svg></a>
+      <div class="profile-menu" data-profile-menu>
+        <button class="icon-btn profile-btn" type="button" aria-label="Account menu" aria-haspopup="true" aria-expanded="false" aria-controls="profile-dropdown"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="5"/><path d="M3 22c0-4.7 4-7.5 9-7.5s9 2.8 9 7.5"/></svg></button>
+        <div class="profile-dropdown" id="profile-dropdown">
+          <ul>
+            <li><a href="login.html"><i class="fa-regular fa-user" aria-hidden="true"></i>Login</a></li>
+            <li><a class="profile-orders" href="orders.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Orders</a></li>
+          </ul>
+        </div>
       </div>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7.5h16V22H4z"/><path d="M8 7.5V6a4 4 0 0 1 8 0v1.5"/></svg><span class="cart-count" id="cart-count" hidden>0</span></a>
     </div>
-    <a class="icon-btn cart-link" href="cart.html" aria-label="Cart">
-      <i class="fa-solid fa-bag-shopping"></i>
-      <span class="cart-count" id="cart-count" hidden>0</span>
-    </a>
-    <a class="btn-gold nav-cta" href="index.html#shop">Shop Now<i class="fa-solid fa-arrow-right btn-ico btn-ico--after" aria-hidden="true"></i></a>
-    <button class="icon-btn d-lg-none" type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-controls="mobile-nav" aria-expanded="false">
-      <i class="fa-solid fa-bars"></i>
-    </button>
+  </div>
+  <div class="mega" id="mega-shop">
+    <ul>
+      <li><a href="products.html"><div class="pic"><img src="assets/images/web/hero_slide3.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>All Products</strong><span>Browse the collection</span></a></li>
+      <li><a href="product-detail.html?id=rejuv4all-hair-elixir-50ml"><div class="pic"><img src="assets/images/herosection/hero_slide3.png" alt="" width="1200" height="896" loading="lazy"></div><strong>Signature Elixir</strong><span>50 ml restorative hair oil</span></a></li>
+      <li><a href="index.html#shop"><div class="pic"><img src="assets/images/web/protocol_pipette.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>Quick Shop</strong><span>Add the elixir to your cart</span></a></li>
+      <li><a href="cart.html"><div class="pic"><img src="assets/images/web/product_macro.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>Your Cart</strong><span>Review and check out</span></a></li>
+    </ul>
+  </div>
+  <div class="mega" id="mega-ritual">
+    <ul>
+      <li><a href="index.html#ritual"><div class="pic"><img src="assets/images/web/daily_protocol.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>The Ritual</strong><span>Four simple steps</span></a></li>
+      <li><a href="index.html#formula"><div class="pic"><img src="assets/images/web/product_ripples_detail.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>The Formula</strong><span>What goes into every drop</span></a></li>
+      <li><a href="index.html#goals"><div class="pic"><img src="assets/images/web/protocol_hair.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>Hair Goals</strong><span>Explore common concerns</span></a></li>
+      <li><a href="index.html#journey"><div class="pic"><img src="assets/images/web/stage_concern.webp" alt="" width="1200" height="896" loading="lazy"></div><strong>The Journey</strong><span>Three stages of care</span></a></li>
+    </ul>
   </div>
 </header>
 
 <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
 <aside class="drawer" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true">
-  <div class="drawer-head">
-    <a class="drawer-logo" href="index.html" aria-label="Rejuv4All home"><img src="assets/images/web/logo_transparent.png" alt="Rejuv4All" width="700" height="254"></a>
-    <button type="button" class="drawer-close" id="mobile-close-btn" aria-label="Close navigation menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  <button type="button" class="drawer-close" id="mobile-close-btn">Close navigation menu</button>
+  <div class="drawer-scroll">
+    <a class="menu-promo" href="index.html#shop"><strong>Free Worldwide Shipping</strong><span class="tlink">Shop the Elixir<span class="box"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <div class="menu-card">
+      <h2>Signature Hair Care</h2>
+      <a href="index.html#shop"><strong>The Signature Elixir<span class="tag-gold">Signature</span></strong>50 ml restorative hair oil</a>
+      <a href="index.html#ritual"><strong>The Ritual</strong>Four simple steps for daily care</a>
+      <a href="index.html#formula"><strong>The Formula</strong>What goes into every drop</a>
+      <a href="index.html#goals"><strong>Hair Journey</strong>Explore common hair concerns</a>
+      <a class="btn" href="products.html">Shop All Products<span class="arw"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <details><summary>Client Care<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+        <a href="index.html#faq">FAQ, Shipping &amp; Returns</a>
+        <a href="index.html#reviews">Client Stories</a>
+        <a href="orders.html">Orders</a>
+      </details>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-social">
+      <a href="#" aria-label="Instagram (link to be added)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Facebook (link to be added)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      <a href="#" aria-label="YouTube (link to be added)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+    </div>
   </div>
-  <nav class="drawer-nav" aria-label="Mobile">
-    <a href="index.html">Home</a>
-    <a href="about.html">Our Story</a>
-    <a href="index.html#goals">Hair Journey</a>
-    <a href="index.html#shop">The Signature Elixir</a>
-    <a href="index.html#ritual">The Ritual</a>
-    <a href="products.html">Products</a>
-    <a href="index.html#formula">The Formula</a>
-    <a href="contact.html">Contact</a>
-  </nav>
   <div class="drawer-foot">
-    <a class="btn-gold btn-block" href="index.html#shop">Shop Now</a>
-    <a class="drawer-cart" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><span>Cart</span><span class="drawer-cart-count" id="drawer-cart-count" hidden>0</span></a>
+    <a href="login.html">Log In<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="5"/><path d="M3 22c0-4.7 4-7.5 9-7.5s9 2.8 9 7.5"/></svg></a>
+    <a href="products.html">Shop All Products<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
   </div>
 </aside>
 
 <main>
+
+<a class="promo promo-m" href="index.html#shop"><span>Complimentary shipping on <b>every order</b></span></a>
+
 <!-- Hero: photographic, text layered over the image -->
 <section class="shop-hero">
   <picture class="shop-hero__bg">

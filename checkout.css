@@ -73,3 +73,34 @@
 .co-back { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.1rem; font-size: 11px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--black); transition: color .25s; }
 .co-back:hover { color: var(--gold-text); }
 .co-note { color: rgba(16, 16, 16, .65); }
+
+/* ---------- Homepage design system: checkout fields and panels (navbar and tokens come from cart.css) ---------- */
+/* form fields */
+.ds .field label { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: .04em; color: var(--black); }
+.ds .field input, .ds .field select, .ds .field textarea { border: 1px solid var(--line); border-radius: 4px; background-color: var(--white); box-shadow: none; font-family: var(--font-sans); color: var(--black); }
+.ds .field input:hover, .ds .field select:hover, .ds .field textarea:hover { border-color: var(--gold); }
+.ds .field input:focus, .ds .field select:focus, .ds .field textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-20); }
+.ds .field.has-error input, .ds .field.has-error select, .ds .field.has-error textarea { border-color: #ba1a1a; }
+.ds .field input::placeholder, .ds .field textarea::placeholder { color: var(--muted); }
+
+.ds .co-card { border: 1px solid var(--line); border-radius: 4px; }
+.ds .co-card__title { font-family: var(--font-sans); font-weight: 600; font-size: 20px; }
+.ds .co-required, .ds .co-item__meta, .ds .co-note { color: var(--muted); }
+.ds .opt { font-family: var(--font-sans); color: var(--muted); }
+.ds .field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%238a6a16' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .9rem center; }
+.ds .iti { --iti-border-color: var(--line); --iti-hover-color: var(--chip); --iti-arrow-color: var(--gold-text); }
+.ds .iti__dropdown-content { border-radius: 4px; font-family: var(--font-sans); }
+.ds .co-item__img { border-radius: 4px; }
+.ds .co-item__img img { border-radius: 3px; }
+.ds .co-item__name { font-family: var(--font-sans); font-weight: 600; }
+.ds .co-item__qty { background: var(--black); color: var(--gold); }
+.ds .co-back { font-size: 14px; letter-spacing: normal; text-transform: none; }
+.ds .co-back i { display: inline-grid; place-items: center; width: 23px; height: 23px; border-radius: 2px; background: var(--gold); color: var(--black); font-size: 11px; }
+.ds .co-status.is-error { color: #ba1a1a; }
+@media (min-width: 992px) { .ds .co-summary { top: 88px; } }
+
+/* Proceed to Pay: same hover as the homepage buttons. The background fades; only the arrow glyph glides, its box stays still. */
+.ds #co-pay > i, .ds #co-pay:hover > i, .ds #co-pay:focus-visible > i { transform: none; }
+.ds #co-pay > i::before { display: block; transition: transform .3s var(--ease); }
+.ds #co-pay:not([disabled]):hover > i::before, .ds #co-pay:not([disabled]):focus-visible > i::before { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .ds #co-pay:not([disabled]):hover > i::before, .ds #co-pay:not([disabled]):focus-visible > i::before { transform: none; } }
