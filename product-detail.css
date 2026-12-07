@@ -306,3 +306,12 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds .pd-note { padding-top: calc(124px + 3rem); }
 .ds .glow { background: rgba(227, 189, 95, .1); }
 @media (max-width: 991.98px) { .ds .pd-crumbbar { padding-top: 1.25rem; } .ds .pd-missing { padding-top: 4rem; } .ds .pd-note { padding-top: 3rem; } }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .pd-crumbs, .ds .pd-shop .eyebrow, .ds .pd-shop .stock, .ds .specs dt, .ds .micro-light, .ds .gallery-badge { letter-spacing: normal; }
+.ds .gallery-badge { font-size: 11px; }
+.ds .specs dd { font-size: 13px; font-weight: 400; }
+.ds .qty input { font-family: var(--font-sans); font-size: 15px; }
+.ds .pd-tabs .goal-tab { font-size: 15px; }
+.ds .pd-tabs .goal-tab.is-active { font-weight: 400; }
+.ds .pd-missing h1 { letter-spacing: -.015em; line-height: 1.14; }

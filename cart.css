@@ -302,3 +302,8 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds #checkout-btn > i::before { display: block; transition: transform .3s var(--ease); }
 .ds #checkout-btn:not([disabled]):hover > i::before, .ds #checkout-btn:not([disabled]):focus-visible > i::before { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .ds #checkout-btn:not([disabled]):hover > i::before, .ds #checkout-btn:not([disabled]):focus-visible > i::before { transform: none; } }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .intro__eyebrow, .ds .cart-head, .ds .summary-rows dt { letter-spacing: normal; }
+.ds .stepper__val { font-size: 15px; font-weight: 400; }
+.ds .cart-empty h2 { letter-spacing: -.015em; line-height: 1.14; }

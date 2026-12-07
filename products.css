@@ -427,3 +427,14 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds .shop-hero__text { font-family: var(--font-sans); }
 @media (max-width: 575.98px) { .ds .p-add { font-size: 13px; letter-spacing: normal; } }
 @media (max-width: 991.98px) { .ds .shop-hero { padding-top: 2rem; } }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .result-count, .ds .ctl label, .ds .p-badge { letter-spacing: normal; }
+.ds .p-badge { font-size: 11px; }
+.ds .shop-hero__text { font-size: clamp(17px, .35vw + 15px, 20px); line-height: 1.45; }
+.ds .ctl select, .ds .search-box input, .ds #shop-sort, .ds #shop-sort option { font-size: 15px; }
+.ds .p-card__name { font-size: 15px; }
+.ds .p-card__sub { font-size: 13px; }
+.ds .p-card__desc { font-size: 14px; }
+@media (min-width: 576px) { .ds .p-card__name { font-size: 18px; } }
+.ds .shop-empty h2 { letter-spacing: -.015em; line-height: 1.14; }

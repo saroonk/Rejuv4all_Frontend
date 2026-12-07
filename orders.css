@@ -352,3 +352,7 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds .ord__detail, .ds .ord-line, .ds .ord-sum .is-total { border-color: var(--line); }
 .ds .ord-empty > i { color: var(--gold-text); }
 .ds .ord-empty h2 { font-family: var(--serif); font-weight: 400; font-size: 32px; }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .intro__eyebrow, .ds .ord__meta dt, .ds .ord__total-label, .ds .ord-info dt, .ds .ord-sum dt, .ds .ord-status { letter-spacing: normal; }
+.ds .ord-empty h2 { letter-spacing: -.015em; line-height: 1.14; }

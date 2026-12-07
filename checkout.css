@@ -104,3 +104,8 @@
 .ds #co-pay > i::before { display: block; transition: transform .3s var(--ease); }
 .ds #co-pay:not([disabled]):hover > i::before, .ds #co-pay:not([disabled]):focus-visible > i::before { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .ds #co-pay:not([disabled]):hover > i::before, .ds #co-pay:not([disabled]):focus-visible > i::before { transform: none; } }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .field label, .ds .opt { letter-spacing: normal; }
+.ds .field label .req { font-weight: 400; } /* DM Mono ships in one weight; avoids faux bold */
+.ds .co-item__name { font-size: 15px; }

@@ -260,3 +260,6 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds .form-status.is-error { color: #ba1a1a; }
 .ds .form-status.is-ok { color: var(--gold-text); }
 @media (min-width: 992px) { .ds .form-col { border-left-color: var(--line); } }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .intro__eyebrow, .ds .field label, .ds .info-list dt { letter-spacing: normal; }

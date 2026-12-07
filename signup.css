@@ -668,3 +668,8 @@ html.ds.drawer-open, html.ds.drawer-open body { overflow: hidden; }
 .ds .iti { --iti-border-color: var(--line); --iti-hover-color: var(--chip); --iti-arrow-color: var(--gold-text); --iti-text-gray: var(--muted); }
 .ds .iti__dropdown-content { border: 1px solid var(--line); border-radius: 4px; font-family: var(--font-sans); }
 .ds .iti__search-input { border-radius: 0; }
+
+/* ---------- Typography alignment with the homepage (type properties only) ---------- */
+.ds .intro__eyebrow, .ds .field label, .ds .perk-num { letter-spacing: normal; }
+.ds .auth-switch-link { font-weight: 500; }
+.ds .iti__search-input { font-size: 15px; }
